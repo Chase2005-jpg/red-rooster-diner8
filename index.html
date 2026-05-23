@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Red Rooster Diner | Croghan, NY</title>
+  <meta name="description" content="Red Rooster Diner in Croghan, NY. Breakfast, lunch, and Friday/Saturday dinner specials. Online ordering coming soon." />
+  <meta property="og:title" content="Red Rooster Diner | Croghan, NY" />
+  <meta property="og:description" content="Good food. Good people. Red Rooster. Serving Croghan, NY daily." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://redroosterdiner.com" />
+  <meta property="og:image" content="/rooster-building.webp" />
+  <link rel="stylesheet" href="/styles.css" />
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"Restaurant","name":"Red Rooster Diner","url":"https://redroosterdiner.com","telephone":"+1-315-301-4242","address":{"@type":"PostalAddress","streetAddress":"9861 NY-812","addressLocality":"Croghan","addressRegion":"NY","postalCode":"13327","addressCountry":"US"},"servesCuisine":["American","Breakfast","Diner"],"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"06:00","closes":"20:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":["Saturday","Sunday"],"opens":"07:00","closes":"20:00"}]}
+  </script>
+</head>
+<body>
+  <div class="topbar">
+    <span>📍 Croghan, NY</span>
+    <span>🕘 6AM - 8PM Monday - Friday <b>|</b> 7AM - 8PM Saturday - Sunday</span>
+  </div>
+
+  <header class="nav">
+    <a class="logo" href="#top"><img src="/rooster-logo.jpg" alt="Red Rooster Diner logo"></a>
+    <nav>
+      <a class="active" href="#top">Home</a>
+      <a href="#menu">Menu</a>
+      <a href="#friday-dinner">Friday Dinner</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="order-button" type="button" onclick="document.getElementById('ordering').scrollIntoView({behavior:'smooth'})">Order Online 🛍</button>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy">
+        <h1>Good food.<br>Good people.<br><span>Red Rooster.</span></h1>
+        <p>Proudly serving Croghan, NY with hearty meals and hometown hospitality.</p>
+        <a class="red-btn" href="#menu">View Our Menu <span>🍴</span></a>
+      </div>
+    </section>
+
+    <section class="info-strip" id="about">
+      <div class="info-card" id="hours">
+        <div class="big-icon">◷</div>
+        <h2>Hours</h2>
+        <p>Monday - Friday<br><strong>6:00 AM - 8:00 PM</strong></p>
+        <p>Saturday - Sunday<br><strong>7:00 AM - 8:00 PM</strong></p>
+      </div>
+      <div class="info-card center-card">
+        <img src="/rooster-logo.jpg" alt="Red Rooster logo" class="mini-logo">
+        <h2>About Us</h2>
+        <p>The Red Rooster Diner is a local favorite in the heart of Croghan, NY. We’re all about great food, friendly service, and making you feel right at home.</p>
+        <a class="outline-btn" href="#menu">Learn More</a>
+      </div>
+      <div class="info-card" id="contact">
+        <div class="pin">●</div>
+        <h2>Find Us</h2>
+        <p>9861 NY-812<br>Croghan, NY 13327</p>
+        <p>Come see us and enjoy a homemade meal today!</p>
+        <a class="outline-btn" href="https://maps.google.com/?q=9861+NY-812+Croghan+NY+13327">Get Directions</a>
+      </div>
+    </section>
+
+    <section class="menu-preview" id="menu">
+      <h2 class="section-title">Our Menu</h2>
+      <div class="preview-grid">
+        <article class="preview-card">
+          <div class="badge">☀</div>
+          <div class="preview-text">
+            <h3>Regular Menu</h3>
+            <h4>Served Daily</h4>
+            <p>Breakfast served daily until 2:00 PM<br>Lunch served daily 11:00 AM - 2:00 PM</p>
+            <ul>
+              <li>Breakfast Favorites</li><li>Appetizers</li><li>Burgers & Sandwiches</li><li>Lunch Dishes</li><li>Kids Menu</li>
+            </ul>
+            <a class="red-btn small" href="#regular-menu">View Regular Menu</a>
+          </div>
+          <div class="plate breakfast"></div>
+        </article>
+        <article class="preview-card" id="friday-dinner">
+          <div class="badge moon">☾</div>
+          <div class="preview-text">
+            <h3>Friday & Saturday Dinner</h3>
+            <h4>4:00 PM - 8:00 PM</h4>
+            <p>Special dinner menu available Friday & Saturday nights.</p>
+            <ul>
+              <li>Baskets</li><li>Dinners</li><li>Seafood</li><li>Pasta & More</li>
+            </ul>
+            <a class="red-btn small" href="#dinner-menu">View Dinner Menu</a>
+          </div>
+          <div class="plate fish"></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="full-menu" id="regular-menu">
+      <div class="section-heading">
+        <p>Regular Menu</p>
+        <h2>Breakfast, Appetizers & Lunch</h2>
+        <span>Drinks, ice cream, and dessert extras are intentionally left off for now.</span>
+      </div>
+      <div class="menu-columns">
+        <div class="menu-card"><h3>Breakfast <span>Available until 2 PM</span></h3><ul>
+          <li><b>Traditional Croghan Breakfast</b><em>$10</em><small>Two eggs, meat, home fries, and toast. Make it 3 eggs +$1.</small></li>
+          <li><b>Breakfast Sandwich</b><em>$10</em><small>Two scrambled eggs, meat, cheese, and home fries.</small></li>
+          <li><b>Eggs Benedict</b><em>$12</em><small>Poached eggs with Canadian bacon or sausage patties, English muffin, hollandaise, and home fries.</small></li>
+          <li><b>Sausage Gravy & Biscuits</b><em>$12</em><small>Two eggs, biscuits with sausage gravy, and home fries.</small></li>
+          <li><b>Scrambled Eggs & Diced Ham</b><em>$10</em><small>Served with home fries and toast.</small></li>
+          <li><b>Omelette</b><em>$12</em><small>Up to four fillings and a cheese, served with home fries and toast.</small></li>
+          <li><b>Steak & Eggs</b><em>$15</em><small>Two eggs, steak, home fries, and toast.</small></li>
+          <li><b>Croghan Classic</b><em>$15</em><small>Three eggs, meat, home fries, toast, plus three pancakes or French toast.</small></li>
+          <li><b>What the Waffle</b><em>$12</em><small>Waffle layered with sausage gravy, bacon, eggs, and home fries.</small></li>
+          <li><b>Pancake, French Toast, or Waffle</b><em>$5 / $8 / $10</em><small>One, two, or three pieces. Fruit, whipped cream, or chocolate chips extra.</small></li>
+          <li><b>Oatmeal</b><em>$6-$8</em><small>Plain, brown sugar & raisins, or fruit.</small></li>
+        </ul></div>
+        <div class="menu-card"><h3>Appetizers <span>Available 11 AM-2 PM</span></h3><ul>
+          <li><b>Fries</b><em>$5</em><small>Add bacon, cheese, or gravy +$1 each. Sour cream +50¢.</small></li>
+          <li><b>Onion Rings</b><em>$6</em><small>Served with ranch, BBQ, or petal sauce.</small></li>
+          <li><b>Mozzarella Sticks</b><em>$8</em><small>Six sticks served with marinara.</small></li>
+          <li><b>Deep Fried Cheese Curd</b><em>$8</em><small>Served with marinara.</small></li>
+          <li><b>Loaded Tater Tots</b><em>$9.75</em><small>Bacon, cheese, and sour cream.</small></li>
+          <li><b>Boneless Wings</b><em>$11</em><small>Ten ounces with celery and ranch or bleu cheese. Buffalo, honey mustard, BBQ, or garlic parmesan.</small></li>
+          <li><b>Chicken Tenders</b><em>$1.50 each</em></li>
+          <li><b>Fruit Cup</b><em>$4.50</em></li>
+          <li><b>Daily Soup</b><em>$4 / $6</em><small>Cup or bowl.</small></li>
+        </ul></div>
+        <div class="menu-card wide"><h3>Lunch <span>Available 11 AM-2 PM</span></h3><ul class="two-col-list">
+          <li><b>Burger</b><em>$10</em><small>1/2 lb fresh patty. Toppings available.</small></li><li><b>BLT</b><em>$7</em><small>Served toasted.</small></li><li><b>Chicken Tender Basket</b><em>$10</em><small>Five tenders with fries.</small></li><li><b>Chicken Cordon Bleu Sandwich</b><em>$10</em><small>Fried chicken, ham, Swiss, honey mustard.</small></li><li><b>Chicken Sandwich</b><em>$10</em><small>Grilled or fried with lettuce, tomato, cheese, and mayo.</small></li><li><b>Clam Basket</b><em>$13</em><small>Fried clam strips over fries.</small></li><li><b>Egg Salad / Egg & Olive</b><em>$7</em></li><li><b>Fish Fry</b><em>$15</em><small>With fries and coleslaw or homemade mac & cheese when available.</small></li><li><b>French Dip</b><em>$12.95</em><small>Choice of cheese, served with au jus and fries.</small></li><li><b>Ham Dinner</b><em>$12.95</em><small>Mashed potatoes, gravy, and carrots.</small></li><li><b>Grilled Cheese</b><em>$6</em><small>Ham, bacon, tomato, tuna, or turkey available.</small></li><li><b>Haddock Sandwich</b><em>$12.48</em><small>With fries when available.</small></li><li><b>Hoffman Hot Dog</b><em>$6</em><small>Cheese, bacon, or sauerkraut extra.</small></li><li><b>Hot Covered Turkey or Beef Sandwich</b><em>$12.95</em><small>Served with fries or mashed potatoes.</small></li><li><b>Reuben</b><em>$12.95</em><small>Corned beef, sauerkraut, Swiss, 1000 island on fresh rye with fries.</small></li><li><b>Shrimp Basket</b><em>$13</em><small>Fried popcorn shrimp over fries.</small></li><li><b>Tuna / Turkey / Ham Sandwich</b><em>$7</em><small>Served on homemade bread.</small></li><li><b>Philly Steak</b><em>$12</em><small>Onions, peppers, mushrooms, mozzarella, hoagie roll.</small></li><li><b>Quesadilla</b><em>$10</em><small>Chicken, cheese, onion, peppers, salsa, sour cream.</small></li><li><b>Triple Decker Club</b><em>$10</em><small>Ham, chicken, or turkey with lettuce, tomato, bacon, mayo, and cheese.</small></li><li><b>Wraps</b><em>$10</em><small>Chicken Caesar, BLT, Buffalo Chicken, or Chicken Bacon Ranch.</small></li><li><b>Salads</b><em>$11</em><small>Buffalo Chicken, Chicken Caesar, or Julian Salad.</small></li>
+        </ul><p class="note">Lunch items are served with chips and a pickle unless otherwise noted. Substitute a side for $2.</p></div>
+      </div>
+    </section>
+
+    <section class="full-menu dinner" id="dinner-menu">
+      <div class="section-heading light"><p>Friday & Saturday Dinner</p><h2>Served 4:00 PM - 8:00 PM</h2><span>Special dinner menu available Friday and Saturday nights.</span></div>
+      <div class="menu-columns dinner-cols">
+        <div class="menu-card dark"><h3>Baskets</h3><ul><li><b>Chicken Tenders</b><em>$12.95</em><small>Five lightly breaded tenders served with hand cut fries.</small></li><li><b>Shrimp Basket</b><em>$12.95</em><small>Fried popcorn shrimp served with hand cut fries.</small></li><li><b>Clam Basket</b><em>$12.95</em><small>Fried clam strips served with hand cut fries.</small></li></ul></div>
+        <div class="menu-card dark"><h3>Dinners</h3><ul><li><b>Manicotti</b><em>$14.95</em><small>Ricotta, provolone, marinara. Add meatball +$1.</small></li><li><b>Ravioli</b><em>$14.95</em><small>Cheese ravioli topped with marinara. Add meatball +$1.</small></li><li><b>Homemade Macaroni & Cheese</b><em>$14.95</em></li><li><b>Seafood Platter</b><em>$27.95</em><small>Haddock, popcorn shrimp, clam strips, scallops, fries, and coleslaw.</small></li><li><b>Philly Steak</b><em>$15.95</em><small>Onions, peppers, mushrooms, mozzarella, fries.</small></li><li><b>Turkey Dinner</b><em>$16.95</em><small>Mashed potatoes, turkey gravy, stuffing, cranberry sauce.</small></li><li><b>Chicken Parmesan</b><em>$19.95</em><small>Breaded chicken with mozzarella and marinara over pasta.</small></li><li><b>Fish Fry</b><em>$19.95</em><small>Breaded haddock with fries and coleslaw or macaroni & cheese.</small></li><li><b>Broiled Haddock</b><em>$19.95</em><small>Lemon sherry wine with oreganot topping and a side.</small></li><li><b>Fettuccine Alfredo</b><em>$14.95</em><small>Add broccoli +$1 or chicken +$4.</small></li></ul><p class="note">Dinners are served with a side salad. Cash pricing shown.</p></div>
+      </div>
+    </section>
+
+    <section class="features" id="ordering">
+      <div><span>🥘</span><b>Made Fresh</b><p>Homemade food made with care</p></div>
+      <div><span>👨‍👩‍👧‍👦</span><b>Family Friendly</b><p>A welcoming place for everyone</p></div>
+      <div><span>♡</span><b>Local & Proud</b><p>Proudly serving the Croghan community</p></div>
+      <div><span>🛍</span><b>Order Online</b><p>Coming soon through SpotOn</p></div>
+    </section>
+  </main>
+  <footer><img src="/rooster-logo.jpg" alt="Red Rooster logo"><p>Red Rooster Diner · 9861 NY-812, Croghan, NY 13327 · Mon-Fri 6AM-8PM · Sat-Sun 7AM-8PM</p></footer>
+</body>
+</html>
